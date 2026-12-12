@@ -31,7 +31,7 @@ I'm a final-year Computer Science student who likes the unglamorous half of AI e
 ### [IntentShield](https://github.com/Suhas-123-cell/IntentShield)
 Offline-first guardrail that sits between an AI agent and its MCP tools. Every proposed call is normalised, policy-checked, audited, and answered **ALLOW / REVIEW / BLOCK** before any side effect.
 
-**Result, on 220 held-out MSB cases (qwen2.5:7b):** harmful actions executed fell from **58.5% → 0.0%**. The repo is upfront that a hold-everything baseline also hits 0.0%, so it reports what IntentShield does *differently* (no harmful call reaches the review queue) and what it costs (9–14 pts task completion).
+**Result, on MCP Security Bench (220 cases drawn from the attack templates the rules were tuned on, three local agent models):** harmful actions executed fell from **15–59% → 0.0%**. The repo is upfront that a trivial baseline also hits 0.0%, so it reports what IntentShield does *differently* (no harmful call reaches the review queue, against up to 19% of cases for the baseline) and what it costs (8–14 pts task completion).
 
 `Python` `MCP` `Policy engine` `uv`
 
