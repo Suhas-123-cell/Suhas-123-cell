@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=190&section=header&text=Maddali%20Suhas%20Choudary&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=I%20build%20agentic%20AI%20systems%20%E2%80%94%20and%20measure%20them%20honestly&descSize=16&descAlignY=58" alt="header" width="100%" />
+<a href="https://suhaschowdary.qzz.io"><img src="assets/banner.png" width="100%" alt="Maddali Suhas Choudary, creator of intentshield-mcp on PyPI. AI agents that check before they act. Agents, guardrails, search, evals." /></a>
 
 <div align="center">
 
