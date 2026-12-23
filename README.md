@@ -96,8 +96,7 @@ QLoRA-style fine-tune of Qwen2.5-1.5B (4-bit) trained locally on an Apple M5 wit
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suhas-123-cell&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhas-123-cell&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhas-123-cell&layout=compact&title_color=2142c7&text_color=2f3b63&bg_color=f5f8fd&border_color=d5e0f7&border_radius=12" alt="top languages" />
 
 </div>
 
